@@ -1,5 +1,6 @@
+import React from 'react';
 function HeroSection() {
-  return null;
+  return 
 }
 
 export default HeroSection;

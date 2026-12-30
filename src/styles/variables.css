@@ -1,3 +1,42 @@
 :root {
-  /* Design tokens will be defined after visual specs and assets are confirmed. */
+  --color-background-start: #FDB5FF;
+  --color-background-end: #BC39CB;
+
+  --gradient-background: linear-gradient(
+    180deg,
+    var(--color-background-start) 0%,
+    var(--color-background-end) 100%
+  );
+}
+
+@font-face {
+  font-family: 'Okine Sans';
+  src: url('../assets/fonts/MADEOkineSansPERSONALUSE-Medium.otf') format('opentype');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Okine Sans';
+  src: url('../assets/fonts/MADEOkineSansPERSONALUSE-Bold.otf') format('opentype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Okine Sans';
+  src: url('../assets/fonts/MADEOkineSansPERSONALUSE-Black.otf') format('opentype');
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --font-primary: 'Okine Sans', sans-serif;
+
+  --font-weight-medium: 500;
+  --font-weight-bold: 700;
+  --font-weight-black: 900;
 }
